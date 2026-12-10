@@ -19,7 +19,8 @@
     "description": "$string:mainability_description",
     "mainElement": "MainAbility",
     "deviceTypes": [
-      "default"
+      "default",
+      "tablet"
     ],
     "metadata": [
       {
